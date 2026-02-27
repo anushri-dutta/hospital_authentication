@@ -7,7 +7,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.codingshuttle.youtube.hospitalManagement.dto.LoginRequestDto;
-import com.codingshuttle.youtube.hospitalManagement.service.Authservice;
+import com.codingshuttle.youtube.hospitalManagement.dto.LoginResponseDto;
+import com.codingshuttle.youtube.hospitalManagement.dto.SignUpResponseDto;
+import com.codingshuttle.youtube.hospitalManagement.security.Authservice;
 
 import lombok.RequiredArgsConstructor;
 
@@ -20,8 +22,13 @@ public class AuthController {
 
     @PostMapping("/login")
     public ResponseEntity<String> login(@RequestBody LoginRequestDto loginRequestDto) {
-        LoginRequestDto user = authservice.login(loginRequestDto);
+        LoginResponseDto user = authservice.login(loginRequestDto);
         return ResponseEntity.ok("Login response: " + user);
+    }
+
+    @PostMapping("/signUp")
+    public ResponseEntity<SignUpResponseDto> singUp(@RequestBody LoginRequestDto loginRequestDto) {
+        return ResponseEntity.ok(authservice.signUp(loginRequestDto));
     }
     
 }
