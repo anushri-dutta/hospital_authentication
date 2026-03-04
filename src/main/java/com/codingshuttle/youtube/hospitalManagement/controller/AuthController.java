@@ -23,7 +23,7 @@ public class AuthController {
     @PostMapping("/login")
     public ResponseEntity<String> login(@RequestBody LoginRequestDto loginRequestDto) {
         LoginResponseDto user = authservice.login(loginRequestDto);
-        return ResponseEntity.ok("Login response: " + user);
+        return ResponseEntity.ok(user.toString());
     }
 
     @PostMapping("/signUp")
