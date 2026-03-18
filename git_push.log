@@ -1,0 +1,35 @@
+remote: error: GH013: Repository rule violations found for refs/heads/oAuth.        
+remote: 
+remote: - GITHUB PUSH PROTECTION        
+remote:   —————————————————————————————————————————        
+remote:     Resolve the following violations before pushing again        
+remote: 
+remote:     - Push cannot contain secrets        
+remote: 
+remote:             
+remote:      (?) Learn how to resolve a blocked push        
+remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push        
+remote:             
+remote:             
+remote:       —— Google OAuth Client ID ————————————————————————————        
+remote:        locations:        
+remote:          - commit: 665e26b4913393bd977afae3e2c9d9c9b67f1a39        
+remote:            path: src/main/resources/application.yml:4        
+remote:             
+remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+remote:        https://github.com/anushri-dutta/hospital_authentication/security/secret-scanning/unblock-secret/3B68wSGZrpurcTV1AmCRtOAcE1O        
+remote:             
+remote:             
+remote:       —— Google OAuth Client Secret ————————————————————————        
+remote:        locations:        
+remote:          - commit: 665e26b4913393bd977afae3e2c9d9c9b67f1a39        
+remote:            path: src/main/resources/application.yml:5        
+remote:             
+remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+remote:        https://github.com/anushri-dutta/hospital_authentication/security/secret-scanning/unblock-secret/3B68wWnnGmFkOhFge15dbdEQH6n        
+remote:             
+remote: 
+remote: 
+To https://github.com/anushri-dutta/hospital_authentication.git
+ ! [remote rejected] oAuth -> oAuth (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/anushri-dutta/hospital_authentication.git'

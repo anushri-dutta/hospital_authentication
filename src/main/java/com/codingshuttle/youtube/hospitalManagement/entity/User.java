@@ -6,6 +6,8 @@ import java.util.List;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.userdetails.UserDetails;
 
+import com.codingshuttle.youtube.hospitalManagement.entity.type.OAuthProviderType;
+
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -26,6 +28,12 @@ public class User implements UserDetails {
 
     @Column(nullable = false)
     private String password;
+
+
+    private String providerId;
+
+    @Enumerated(EnumType.STRING)
+    private OAuthProviderType providerType;
 
     @Override
     public Collection<? extends GrantedAuthority> getAuthorities() {
